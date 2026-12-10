@@ -25,18 +25,6 @@ signal matching where identities never leave the building.**
 
 ---
 
-## 🎬 Two-Minute Walkthrough
-
-<!-- PLACEHOLDER: embed 2-minute Loom demo. Suggested storyboard:
-     0:00 landing page → 0:20 /demo gate playground (drag confidence below
-     threshold, watch fail-safe routing) → 0:50 drop a real invoice PDF →
-     1:10 auto-approval + anonymized hashes → 1:30 Signals page cross-node
-     match with quality score → 1:50 audit trail with actor attribution. -->
-
-[![Watch the demo](docs/media/loom-thumbnail.png)](https://www.loom.com/share/PLACEHOLDER)
-
----
-
 ## The Problem: Fraud Lives Between Banks
 
 Duplicate financing and trade-based money laundering (TBML) exploit a
@@ -87,10 +75,6 @@ flowchart LR
     style A4 fill:#238636,color:#fff
 ```
 
-<!-- PLACEHOLDER: docs/media/architecture-full.png — high-fidelity system
-     diagram (middleware gate → canonical route stack → RLS Postgres →
-     consortium transport), exported from the design system. -->
-
 ### The pipeline, in one pass
 
 | Stage | What happens | The property that matters |
@@ -106,24 +90,7 @@ flowchart LR
 
 ## 📸 Product
 
-<!-- PLACEHOLDER GALLERY — high-fidelity screenshots (dark theme, IBM Plex):
-  docs/media/01-dashboard.png     — Banker's workstation: review counter, consortium alerts, activity chart
-  docs/media/02-demo-gate.png     — Public /demo: the real gate failing safe in-browser
-  docs/media/03-signals.png       — Scored cross-node match cards with "Why this score"
-  docs/media/04-audit.png         — Actor-attributed audit trail (by email / by api-key)
-  docs/media/05-playground.png    — In-app API playground: live request console + cURL builder
-  docs/media/06-partners.png      — Node-to-node onboarding
--->
-
-| The Banker's Workstation | Scored Consortium Signals |
-|---|---|
-| ![Dashboard](docs/media/01-dashboard.png) | ![Signals](docs/media/03-signals.png) |
-
-| The Fail-Safe Gate (public demo) | Immutable Actor-Attributed Audit |
-|---|---|
-| ![Demo](docs/media/02-demo-gate.png) | ![Audit](docs/media/04-audit.png) |
-
-**Don't take the screenshots' word for it** — the [interactive demo](https://consortium-ai-web.vercel.app/demo)
+The [interactive demo](https://consortium-ai-web.vercel.app/demo)
 runs the *actual production gate function* and real SHA-256 hashing in your
 browser, no signup, nothing stored.
 
